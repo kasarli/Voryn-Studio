@@ -1,2 +1,2 @@
-# Go to projects👉👆
+# Go to projects👆
 Projects and development of voryn studio
